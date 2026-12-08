@@ -274,7 +274,7 @@ Object.assign(greek, {
  "diningNautilus": "Σελήνια",
  "diningMeltemi": "Παραλία Κανάκια",
  "diningEprepe": "Όρμος Blue Harbor",
- "diningBoukourimiza": "Sense Beach, Αιάντειο"
+ "diningPeriOrexeos": "Κοντά στο Sense Beach, Αιάντειο"
 });
 Object.assign(hebrew, {
  "diningWaterfrontTitle": "על טיילת החוף של סלמינה",
@@ -293,7 +293,7 @@ Object.assign(hebrew, {
  "diningNautilus": "סלניה",
  "diningMeltemi": "חוף קנאקיה",
  "diningEprepe": "מפרץ Blue Harbor",
- "diningBoukourimiza": "Sense Beach, אייאנטיו"
+ "diningPeriOrexeos": "ליד Sense Beach, אייאנטיו"
 });
 const english = {};
 const englishAlt = new Map();
