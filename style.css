@@ -39,3 +39,5 @@ html[lang="he"] a[href^="tel:"],html[lang="he"] a[href^="mailto:"]{direction:ltr
 .map-link:hover{border-color:currentColor}
 .restaurant-note{flex-basis:100%}
 html[lang="he"] #restaurants h4{letter-spacing:0}
+.greek-name{font-weight:400;color:var(--muted);margin-inline-start:4px}
+.greek-name::before{content:"· ";color:#b7bcb6}
