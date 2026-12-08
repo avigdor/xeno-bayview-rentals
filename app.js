@@ -43,10 +43,6 @@ Object.assign(greek, {
  "viewpointMap": "Το θέατρο στον χάρτη <span aria-hidden=\"true\">↗</span>",
  "viewpointsTitle": "Θέα & όμορφες διαδρομές",
  "nearbyDining": "Στον κοντινό όρμο υπάρχουν δύο ταβέρνες και δύο καφέ, περίπου 15 λεπτά με τα πόδια από το σπίτι κατά μήκος της ακτής. Αναζητήστε το Image Café για να βρείτε την περιοχή.",
- "waterfrontDining": "Στην παραλία της Σαλαμίνας, δοκιμάστε το Bell Air για διεθνή κουζίνα, τα Kakias, Paralia ή Angirovoli δίπλα στη μαρίνα για θαλασσινά, τα Drosopigi κοντά στο Dimis ή Mousaka για παραδοσιακά ελληνικά πιάτα και το KRINOS για ψητά κρέατα. Στο Honey Bee δοκιμάστε λουκουμάδες.",
- "bellAirMap": "Το Bell Air στον χάρτη <span aria-hidden=\"true\">↗</span>",
- "krinosMap": "Το KRINOS στον χάρτη <span aria-hidden=\"true\">↗</span>",
- "villageDining": "Σε άλλες περιοχές, αγαπημένες επιλογές μας είναι τα Kochyli και Latini στα Αμπελάκια, το Nautilus στα Σελήνια, το Meltemi στην παραλία στα Κανάκια, το Eprepe στον όρμο Blue Harbor και το Boukourimiza στο Sense Beach στο Αιάντειο.",
  "diningBooking": "Προτείνουμε κράτηση τραπεζιού τα Σαββατοκύριακα. Οι ημέρες λειτουργίας και η κάλυψη διανομής μπορεί να διαφέρουν· η Wolt εξυπηρετεί το νησί.",
  "restaurantTitle": "Τα αγαπημένα μας εστιατόρια",
  "shoppingText": "Ένα μίνι μάρκετ απέχει περίπου τρία λεπτά με τα πόδια· ο οδηγός των οικοδεσποτών αναφέρει καθημερινή λειτουργία έως τις 21:00. Ο Κρητικός απέχει περίπου επτά λεπτά με αυτοκίνητο, τα σούπερ μάρκετ ΑΒ στην πόλη περίπου 10–15 λεπτά και το Lidl στο Αιάντειο περίπου 20 λεπτά. Επιβεβαιώστε τα τρέχοντα ωράρια πριν ξεκινήσετε.",
@@ -117,23 +113,221 @@ Object.assign(greek, {
  "contactMap": "Η τοποθεσία μας στους Χάρτες Google <span aria-hidden=\"true\">↗</span>",
  "contactMessageTitle": "Καλέστε ή στείλτε μας μήνυμα"
 });
+const hebrew = {
+ "navStay": "הדירות",
+ "navIsland": "גלו את סלמינה",
+ "navJourney": "איך מגיעים",
+ "navContact": "צרו קשר",
+ "plan": "תכננו את השהות <span>↗</span>",
+ "location": "האי סלמינה, יוון",
+ "hero": "קצת יותר קרוב<br>לים.<br><em>קצת יותר רחוק</em><br><em>מהשגרה.</em>",
+ "intro": "ברוכים הבאים ל-Xeno Bayview. המפלט האיי שלכם,<br>במרחק הפלגה קצרה במעבורת מאתונה.",
+ "discover": "מצאו את הבריחה האיית שלכם <span>↗</span>",
+ "heroFoot": "חיים באי יווני, בקצב שלכם",
+ "scroll": "גללו כדי לגלות",
+ "stampTop": "ימים רגועים",
+ "stampBottom": "אוויר מלוח",
+ "welcomeLabel": "KALÓS ÍRTHATE · ברוכים הבאים",
+ "welcomeTitle": "תחושה של אי.<br>מקום שהוא רק שלכם.",
+ "welcomeText": "קפה של בוקר. הכחול של המפרץ הסרוני. זמן שסוף סוף מרגיש שלכם. Xeno Bayview הוא נקודת הפתיחה שלכם להנאות הפשוטות של סלמינה — אי קרוב לאתונה, עם קצב משלו.",
+ "know": "הכירו את האי שלנו <span>↗</span>",
+ "detail1": "◌ &nbsp; המפרץ הסרוני ממש ליד הדלת",
+ "detail2": "☼ &nbsp; קצב ים־תיכוני רגוע",
+ "detail3": "↝ &nbsp; בריחה לאי קרוב לאתונה",
+ "stayLabel": "הרגישו בבית",
+ "stayTitle": "השהות שלכם בסלמינה.",
+ "stayDesc": "בסיס לבקרים נינוחים<br>ולימים של גילוי האי.",
+ "apartmentTitleNew": "Xeno Bayview Apartment Salamina",
+ "apartmentFacts": "2 חדרי שינה · 3 מיטות · חדר רחצה אחד",
+ "apartmentDescription": "דירה מרווחת בבית פרטי עם כניסה משותפת, מרפסת גדולה ונוף למפרץ, 100 מטרים בלבד מהחוף. שתי מיטות קווין ומיטת יחיד אחת מעניקות מקום להתמקם, בסביבה שקטה וירוקה.",
+ "apartmentAmenities": "מטבח מאובזר במלואו · Wi-Fi מהיר · מיזוג אוויר · מכונת כביסה · טלוויזיה · גריל ברביקיו · מגבות וכיסאות חוף",
+ "apartmentRegistration": "מספר רישום: 00003240985",
+ "viewApartment": "צפו בדירה ב-Airbnb <span>↗</span>",
+ "photosLabel": "תמונות הנכס",
+ "apartmentPhoto1": "סלון · תמונה 1",
+ "apartmentPhoto2": "מטבח · תמונה 1",
+ "apartmentPhoto3": "חדר שינה 1 · תמונה 1",
+ "apartmentPhoto4": "חדר שינה 2 · תמונה 1",
+ "apartmentPhoto5": "חדר רחצה · תמונה 1",
+ "apartmentPhoto6": "מרפסת עם נוף למפרץ",
+ "apartmentPhoto7": "סלון · תמונה 2",
+ "apartmentPhoto8": "מטבח · תמונה 2",
+ "apartmentPhoto9": "פינת אוכל · תמונה 1",
+ "apartmentPhoto10": "חדר שינה 1 · תמונה 2",
+ "apartmentPhoto11": "חדר שינה 2 · תמונה 2",
+ "apartmentPhoto12": "מרפסת חיצונית",
+ "penthouseTitle": "Xeno Bayview Penthouse Salamina",
+ "penthouseFacts": "חדר שינה אחד · מיטה אחת · חדר רחצה אחד",
+ "penthouseDescription": "פנטהאוז מואר במרחק 100 מטרים בלבד מהחוף, עם נוף למפרץ ואווירה שלווה. צאו להליכה לאורך החוף בבוקר או תפסו את השקיעה על קו המים.",
+ "penthouseAmenities": "Wi-Fi · מיזוג אוויר · טלוויזיה · צ׳ק־אין עצמאי עם כספת מפתחות",
+ "penthouseRegistration": "מספר רישום: 00003240990",
+ "viewPenthouse": "צפו בפנטהאוז ב-Airbnb <span>↗</span>",
+ "penthousePhoto1": "מטבחון · תמונה 1",
+ "penthousePhoto2": "פינת אוכל · תמונה 1",
+ "penthousePhoto3": "חדר שינה · תמונה 1",
+ "penthousePhoto4": "חדר רחצה · תמונה 1",
+ "penthousePhoto5": "חוץ · תמונה 1",
+ "penthousePhoto6": "חוץ · תמונה 2",
+ "penthousePhoto7": "פינת אוכל · תמונה 2",
+ "penthousePhoto8": "חדר שינה · תמונה 2",
+ "penthousePhoto9": "חדר שינה · תמונה 3",
+ "penthousePhoto10": "חדר שינה · תמונה 4",
+ "penthousePhoto11": "חדר רחצה · תמונה 2",
+ "penthousePhoto12": "תמונה נוספת של הפנטהאוז",
+ "listingNote": "הפרטים והתמונות לקוחים מהמודעות שלנו ב-Airbnb. בקרו ב-Airbnb לגלריות המלאות, השירותים, כללי הבית, המחירים העדכניים והזמינות.",
+ "safetyNote": "במודעות מצוין שיש מצלמות אבטחה חיצוניות ושאין גלאי עשן או גלאי פחמן חד־חמצני. עיינו במידע הבטיחות המלא ב-Airbnb לפני ההזמנה.",
+ "islandLabel": "פחות לחץ. יותר אי.",
+ "islandTitle": "הכירו את האי האהוב החדש שלכם.",
+ "islandDesc": "פינות מקומיות, טיולים לאורך החוף<br>וקצת היסטוריה עתיקה.",
+ "islandinfoCardAlt": "סירות בנמל סלמינה תחת שמי שקיעה צבעוניים",
+ "islandinfoCardLabel": "01 — האי",
+ "islandinfoCardTitle": "גלו את סלמינה.",
+ "islandinfoCardText": "חיי האי, היסטוריה ותרבות",
+ "beachesCardAlt": "מים כחולים צלולים לצד חוף חלוקים בסלמינה",
+ "beachesCardLabel": "02 — החופים",
+ "beachesCardTitle": "עקבו אחרי הכחול.",
+ "beachesCardText": "חופים מומלצים ומפרצונים שקטים",
+ "restaurantsCardAlt": "אנשים יושבים לשולחנות על שפת הים מתחת לשמשיות קש בשקיעה בסלמינה",
+ "restaurantsCardLabel": "03 — המסעדות",
+ "restaurantsCardTitle": "טעימה מהאי.",
+ "restaurantsCardText": "המקומות האהובים עלינו לאכול בהם",
+ "beachesTitle": "חופים וטבע",
+ "nearbyBeaches": "אפשר ללכת ברגל לחופים הקטנים שליד הבית; ברובם יש מעט שירותים, עם מעט צל מעצים, ספסלים או סככות. חוף גדול יותר נמצא ליד הטברנות ובתי הקפה במפרץ הסמוך. הביאו מים, הגנה מהשמש והנעלה מתאימה.",
+ "iliaktiBeach": "איליאקטי נמצא במרחק של כ־10 דקות נסיעה, עם שמשיות, כיסאות ומסעדה קטנה. ייתכן שהשימוש במתקנים מותנה ברכישה; בדקו את התנאים העדכניים במקום. Hot Island Beach,‏ Sense Beach ו-Nato Beach הם אפשרויות נוספות סביב המפרץ ההומה יותר.",
+ "northBeaches": "פסילי אמוס ווסיליקו נמצאים כ־15 דקות נסיעה צפונה, עם מים רדודים, חופים חוליים יותר, מיטות שיזוף, שמשיות וטברנות או בתי קפה. פסילי אמוס נוטה להיות עמוס יותר בקיץ; וסיליקו בדרך כלל שקט יותר. Austria היא טברנה מומלצת בסביבה.",
+ "furtherBeaches": "לטיול נופי, סעו דרך היער לקנאקיה, במרחק של כ־30 דקות. צפו לצל של עצים ולא למיטות שיזוף מאורגנות; עצרו לארוחה ב-Meltemi. Faros Strand הוא חוף נוסף ללא שירותים, ואילו Patitiri Beach Club מציע צל, כיסאות, שולחנות ומסעדה. פריסטריה הוא אזור נוסף שכדאי לגלות לאורך החוף הדרומי.",
+ "cultureTitle": "היסטוריה ותרבות",
+ "islandBackground": "סלמינה שוכנת ממש מעבר למים מאתונה, ומתגוררים בה כ־40,000 תושבי קבע. הקיץ מביא מבקרים רבים נוספים, ביניהם אתונאים עם בתי נופש ואנשים שמגיעים לסוף השבוע.",
+ "localHistory": "האי ידוע בזכות קרב סלמיס בשנת 480 לפנה״ס, שבו הצי היווני הביס את הצי הפרסי. גלו את אנדרטת הקרב ואת המוזיאון הארכאולוגי בעיירה סלמינה. בדקו את שעות הפתיחה לפני הביקור.",
+ "viewpointsTitle": "תצפיות ונסיעות נופיות",
+ "viewpointText": "לנוף פנורמי, עלו לכיוון תיאטרון אאוריפידס. המארחים ממליצים לנסוע עד Cartel, לפנות שמאלה ב-Market In ולהמשיך בעלייה. השקיעה היא זמן אהוב במיוחד לביקור. נסיעה נופית נוספת עוברת לאורך המפרץ דרך סטנו אל המנזר הקדוש של פנאגיה פנרומני; הקפידו על לבוש צנוע בביקור.",
+ "viewpointMap": "מצאו את תצפית התיאטרון <span aria-hidden=\"true\">↗</span>",
+ "restaurantTitle": "המסעדות האהובות עלינו",
+ "nearbyDining": "במפרץ הסמוך יש שתי טברנות ושני בתי קפה, כ־15 דקות הליכה לאורך קו המים מהבית. חפשו את Image Café כדי למצוא את האזור.",
+ "diningBooking": "אנו ממליצים להזמין שולחן בסופי שבוע. ימי הפתיחה ואזורי המשלוחים עשויים להשתנות; Wolt פועלת באי.",
+ "shoppingTitle": "מצרכים, קפה ומאפים",
+ "shoppingText": "מיני־מרקט נמצא כשלוש דקות הליכה מהבית; לפי מדריך המארחים הוא פתוח מדי יום עד 21:00. Kritikos נמצא כשבע דקות נסיעה, סופרמרקטים של AB נמצאים כ־10–15 דקות משם בעיירה, ו-Lidl באייאנטיו נמצא כ־20 דקות משם. בדקו את שעות הפתיחה העדכניות לפני היציאה.",
+ "bakeryText": "לקפה ומאפים, בקרו ב-Cartel שליד Kritikos. נסו את הספנקופיטה (מאפה תרד ופטה) ואת מאפה הטחינה המתוק.",
+ "kritikosMap": "Kritikos <span aria-hidden=\"true\">↗</span>",
+ "lidlMap": "Lidl <span aria-hidden=\"true\">↗</span>",
+ "cartelMap": "קפה Cartel <span aria-hidden=\"true\">↗</span>",
+ "familyTitle": "יום כיף עם ילדים",
+ "familyText": "ליציאה משפחתית, המארחים ממליצים על Adio ליד Hot Island, עם פעילויות במים ומחוצה להם. בדקו ישירות את הפתיחה העונתית, ההתאמה לגילים והמתקנים העדכניים לפני הביקור.",
+ "adioMap": "מצאו את Adio <span aria-hidden=\"true\">↗</span>",
+ "guideTimings": "ההמלצות המקומיות מגיעות מהמארחים שלכם. כל זמני הנסיעה משוערים; שעות פתיחה, שירותים ומחירים עשויים להשתנות.",
+ "journeyLabel": "קרוב יותר ממה שחשבתם",
+ "journeyTitle": "החופשה מתחילה<br>בהפלגה במעבורת.",
+ "journeyIntro": "השאירו את העיר מאחור. סלמינה היא אחד האיים הנגישים ביותר מאתונה, ממש מעבר למים מהיבשה.",
+ "map": "מצאו את נמל המעבורות של פרמה <span>↗</span>",
+ "step1Title": "הגיעו לפרמה",
+ "step1Text": "מאתונה או משדה התעופה, הגיעו לנמל המעבורות של פרמה ברכב, במונית או בתחבורה ציבורית. הקדישו זמן נוסף לפקקים בעיר ולחיבורים.",
+ "step2Title": "חצו לפאלוקיה, סלמינה",
+ "step2Text": "החצייה העיקרית פרמה–פאלוקיה נמשכת כ־15 דקות. המעבורות מובילות נוסעים וכלי רכב. בדקו את זמני היציאה והמחירים העדכניים מול המפעיל.",
+ "step3Title": "גלו את האי בקצב שלכם",
+ "step3Text": "רכב מעניק גמישות להגיע לחופים ולכפרים. גם אוטובוסים מקומיים ומוניות משרתים את האי; בדקו מסלולים וזמינות לפני הנסיעה.",
+ "transportTitle": "בחרו את דרך החצייה.",
+ "peramaTitle": "פרמה ← פאלוקיה",
+ "peramaDetails": "מדריך המארחים מתאר את מעבורת פרמה–פאלוקיה כשירות הפועל 24 שעות, עם חצייה של כ־15 דקות: בערך כל 15 דקות ביום, כל 20 דקות בין 22:00 לחצות, וכל 30 דקות בלילה. חפשו „Perama Salamis ferry” להוראות נסיעה.",
+ "megaraTitle": "מגארה ← סלמינה",
+ "megaraDetails": "החצייה ממגארה יכולה להיות נוחה כשמגיעים ממערב. לפי המדריך יש יציאות בערך כל 30 דקות, ובערב פעם בשעה, כשההפלגה האחרונה בסביבות 23:00 בימי חול ו-21:45 בשבת. בדקו את לוח הזמנים העדכני ואת השירות ביום ראשון מול המפעיל.",
+ "piraeusTitle": "פיראוס ← סלמינה · נוסעים בלבד",
+ "piraeusDetails": "סירת נוסעים בלבד מחברת גם את פיראוס לסלמינה. לפי מדריך המארחים ההפלגה נמשכת כ־40 דקות, עם יציאות כל שעה מיום שני עד שישי. בדקו את נקודת היציאה ולוח הזמנים העדכניים לפני הנסיעה.",
+ "airportTitle": "משדה התעופה של אתונה",
+ "airportDetails": "משדה התעופה של אתונה, סעו ברכבת למניאטיקה או לפיראוס, ומשם במונית למעבורת בפרמה. לחלופין, סעו באוטובוס X96 לפיראוס והמשיכו במונית. מדריך המארחים מעריך את עלות המונית ב־11–14 €; בדקו את המחיר במקום והקדישו זמן לפקקים ולחיבורים.",
+ "ferryVerify": "אלה זמנים משוערים ממדריך המארחים, ולא לוח זמנים עדכני. בדקו את זמני היציאה, ימי הפעילות והמחירים מול מפעיל המעבורת לפני הנסיעה.",
+ "guestLabel": "מהמארחים שלכם",
+ "guestTitle": "הרגישו בבית.",
+ "arrivalTitle": "איך מוצאים את הבית ומבצעים צ׳ק־אין",
+ "findingHome": "Xeno Bayview נמצא בשכונת קסנו. חפשו „Xeno Bayview” ב-Google Maps לקבלת הוראות הגעה לבית.",
+ "homeMap": "מצאו את Xeno Bayview <span aria-hidden=\"true\">↗</span>",
+ "arrivalNotes": "ניתן לבצע צ׳ק־אין עצמאי. פעלו לפי הוראות ההגעה האישיות שלכם לכניסה בשער ולכספת המפתחות של הדירה שלכם. פרטי החיבור ל-Wi-Fi נמסרים באופן פרטי לכל דירה.",
+ "houseNotesTitle": "הערות מעשיות על הבית",
+ "hotWaterNotes": "המים החמים מגיעים מדוד חשמלי, המופעל ממתג בלוח החשמל. המארחים ממליצים להמתין כ־20–30 דקות לחימום המים. פעלו לפי ההוראות שבדירה.",
+ "toiletNotes": "נא להשליך את נייר הטואלט לפח שליד האסלה ולא לאסלה.",
+ "bbqNotes": "גריל הגז זמין בדירת הקומה הקרקעית. נא לנקות אותו לאחר השימוש ולהשאיר את ברז הגז סגור כשאינו בשימוש. כיסאות חוף ומגבות חוף זמינים גם הם לאורחים.",
+ "contactLabel": "דברו איתנו",
+ "contactTitle": "צרו קשר.",
+ "contactLocationTitle": "מצאו את הבית",
+ "contactAddress": "קסנו, האי סלמינה, יוון",
+ "contactMap": "צפו במיקום שלנו ב-Google Maps <span aria-hidden=\"true\">↗</span>",
+ "contactMessageTitle": "התקשרו או שלחו לנו הודעה",
+ "closingLabel": "אי קטן. הרבה סיבות לחזור.",
+ "closingTitle": "נתראה ליד הים.",
+ "closingButton": "גלו את Xeno Bayview <span>↗</span>",
+ "footerText": "ימים באי. פשוט ויפה.",
+ "back": "חזרה למעלה ↑"
+};
+Object.assign(greek, {
+ "diningWaterfrontTitle": "Στην παραλία της Σαλαμίνας",
+ "diningFurtherTitle": "Σε άλλες περιοχές του νησιού",
+ "mapLink": "Χάρτες Google",
+ "diningBellAir": "Διεθνής κουζίνα στην παραλία",
+ "diningKakias": "Θαλασσινά δίπλα στη μαρίνα",
+ "diningParalia": "Θαλασσινά δίπλα στη μαρίνα",
+ "diningAngirovoli": "Θαλασσινά δίπλα στη μαρίνα",
+ "diningDrosopigi": "Παραδοσιακά ελληνικά πιάτα, κοντά στο Dimis",
+ "diningMousaka": "Παραδοσιακά ελληνικά πιάτα",
+ "diningKrinos": "Ψητά κρέατα",
+ "diningHoneyBee": "Λουκουμάδες",
+ "diningKochyli": "Αμπελάκια",
+ "diningLatini": "Αμπελάκια",
+ "diningNautilus": "Σελήνια",
+ "diningMeltemi": "Παραλία Κανάκια",
+ "diningEprepe": "Όρμος Blue Harbor",
+ "diningPeriOrexeos": "Κοντά στο Sense Beach, Αιάντειο"
+});
+Object.assign(hebrew, {
+ "diningWaterfrontTitle": "על טיילת החוף של סלמינה",
+ "diningFurtherTitle": "רחוק יותר",
+ "mapLink": "Google Maps",
+ "diningBellAir": "מטבח לא יווני על הטיילת",
+ "diningKakias": "פירות ים ליד המרינה",
+ "diningParalia": "פירות ים ליד המרינה",
+ "diningAngirovoli": "פירות ים ליד המרינה",
+ "diningDrosopigi": "מנות יווניות מסורתיות, ליד Dimis",
+ "diningMousaka": "מנות יווניות מסורתיות",
+ "diningKrinos": "בשרים על האש",
+ "diningHoneyBee": "לוקומדס (סופגניות דבש יווניות)",
+ "diningKochyli": "אמפלקיה",
+ "diningLatini": "אמפלקיה",
+ "diningNautilus": "סלניה",
+ "diningMeltemi": "חוף קנאקיה",
+ "diningEprepe": "מפרץ Blue Harbor",
+ "diningPeriOrexeos": "ליד Sense Beach, אייאנטיו"
+});
 const english = {};
 const englishAlt = new Map();
 document.querySelectorAll("[data-alt-i]").forEach(el => englishAlt.set(el, el.alt));
 document.querySelectorAll('[data-i]').forEach(el => english[el.dataset.i] = el.innerHTML);
+const languages = {
+ en: { dir: 'ltr', nav: 'Main navigation', switcher: 'Language', title: 'Xeno Bayview — A slower kind of Greek island stay' },
+ el: { dir: 'ltr', strings: greek, alts: greek, nav: 'Κύρια πλοήγηση', switcher: 'Γλώσσα', title: 'Xeno Bayview — Η δική σας απόδραση στη Σαλαμίνα' },
+ he: { dir: 'rtl', strings: hebrew, alts: hebrew, altPrefix: { apartment: 'דירת Xeno Bayview — ', penthouse: 'הפנטהאוז של Xeno Bayview — ' }, nav: 'ניווט ראשי', switcher: 'שפה', title: 'Xeno Bayview — חופשה רגועה באי יווני' }
+};
 function setLanguage(lang) {
- const translations = lang === 'el' ? greek : english;
+ if (!languages[lang]) lang = 'en';
+ const config = languages[lang];
+ const translations = config.strings || english;
  document.querySelectorAll('[data-i]').forEach(el => { el.innerHTML = translations[el.dataset.i] || english[el.dataset.i]; });
- document.querySelectorAll('[data-alt-i]').forEach(el => { el.alt = lang === 'el' ? greek[el.dataset.altI] : englishAlt.get(el); });
+ document.querySelectorAll('[data-alt-i]').forEach(el => {
+  const key = el.dataset.altI;
+  const text = config.alts && config.alts[key];
+  if (!text) { el.alt = englishAlt.get(el); return; }
+  const prefixKey = config.altPrefix && Object.keys(config.altPrefix).find(p => key.startsWith(p + 'Photo'));
+  el.alt = (prefixKey ? config.altPrefix[prefixKey] : '') + text;
+ });
  document.documentElement.lang = lang;
+ document.documentElement.dir = config.dir;
  document.querySelectorAll('[data-lang]').forEach(el => { const active = el.dataset.lang === lang; el.classList.toggle('active', active); el.setAttribute('aria-pressed', String(active)); });
- document.querySelector('nav').setAttribute('aria-label',lang==='el'?'Κύρια πλοήγηση':'Main navigation');
- document.title = lang === 'el' ? 'Xeno Bayview — Η δική σας απόδραση στη Σαλαμίνα' : 'Xeno Bayview — A slower kind of Greek island stay';
- const url = new URL(location.href); if(lang === 'el') url.searchParams.set('lang','el'); else url.searchParams.delete('lang');
+ document.querySelector('nav').setAttribute('aria-label', config.nav);
+ document.querySelector('.languages').setAttribute('aria-label', config.switcher);
+ document.title = config.title;
+ const url = new URL(location.href); if (lang === 'en') url.searchParams.delete('lang'); else url.searchParams.set('lang', lang);
  history.replaceState(null,'',url);
 }
 document.querySelectorAll('[data-lang]').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
-if (new URLSearchParams(location.search).get('lang') === 'el') setLanguage('el');
+const requestedLang = new URLSearchParams(location.search).get('lang');
+if (requestedLang && requestedLang !== 'en' && languages[requestedLang]) setLanguage(requestedLang);
 document.getElementById('year').textContent = new Date().getFullYear();
 
 // Open the linked guide topic before the browser follows its anchor.
