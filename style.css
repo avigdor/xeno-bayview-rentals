@@ -19,13 +19,14 @@ html[lang="he"] .hero-bottom{left:4%;right:6%}
 html[lang="he"] .stay-image>span{left:auto;right:14px}
 html[lang="he"] .explore-card>div{left:auto;right:30px}
 html[lang="he"] .circle-arrow{right:auto;left:25px}
-html[lang="he"] .island-stamp{right:auto;left:6%}
+/* html[lang="he"] .island-stamp{right:auto;left:6%}  */
 html[lang="he"] .header nav{gap:10px 18px;flex-wrap:wrap}
 @media(max-width:650px){
 html[lang="he"] h1{font-size:38px}
 html[lang="he"] .closing h2{font-size:38px}
 html[lang="he"] .explore-card>div{left:16px;right:16px}
-html[lang="he"] .island-stamp{right:24px}
+/* html[lang="he"] .island-stamp{left:24px}   */
+html[lang="he"] .island-stamp {left: auto; right: 6%;}
 html[lang="he"] footer p,html[lang="he"] footer>a:last-child{text-align:left}
 }
 html[lang="he"] a[href^="tel:"],html[lang="he"] a[href^="mailto:"]{direction:ltr;unicode-bidi:isolate}
