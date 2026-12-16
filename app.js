@@ -277,14 +277,14 @@ Object.assign(greek, {
  "diningPeriOrexeos": "Κοντά στο Sense Beach, Αιάντειο"
 });
 Object.assign(hebrew, {
- "diningWaterfrontTitle": "על טיילת החוף של סלמינה",
+ "diningWaterfrontTitle": "על טיילת המפרץ של סלמינה",
  "diningFurtherTitle": "רחוק יותר",
  "mapLink": "Google Maps",
- "diningBellAir": "מטבח לא יווני על הטיילת",
- "diningKakias": "פירות ים ליד המרינה",
- "diningParalia": "פירות ים ליד המרינה",
- "diningAngirovoli": "פירות ים ליד המרינה",
- "diningDrosopigi": "מנות יווניות מסורתיות, ליד Dimis",
+ "diningBellAir": " לא מטבח יווני סטנדרטי",
+ "diningKakias": "דגים ופירות ים ליד המרינה",
+ "diningParalia": "דגים ופירות ים בטיילת",
+ "diningAngirovoli": "טברנה ליד שוק הדגים",
+ "diningDrosopigi": "מנות יווניות מסורתיות, אוכל מוכן לקחת ",
  "diningMousaka": "מנות יווניות מסורתיות",
  "diningKrinos": "בשרים על האש",
  "diningHoneyBee": "לוקומדס (סופגניות דבש יווניות)",
@@ -293,7 +293,7 @@ Object.assign(hebrew, {
  "diningNautilus": "סלניה",
  "diningMeltemi": "חוף קנאקיה",
  "diningEprepe": "מפרץ Blue Harbor",
- "diningPeriOrexeos": "ליד Sense Beach, אייאנטיו"
+ "diningPeriOrexeos": "ליד Sense Beach, טברנה מצויינת"
 });
 const english = {};
 const englishAlt = new Map();
